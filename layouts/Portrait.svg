@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 144">
+  <rect width="92" height="144" rx="8" fill="black"/>
+  <rect width="92" height="144" rx="8" fill="white" opacity=".11"/>
+  <path fill="white" opacity=".18" d="M18 14V8a4 4 0 0 1 4-4h21a4 4 0 0 1 4 4v6h37a4 4 0 0 1 4 4v68a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z"/>
+  <path fill="none" stroke="black" opacity=".45" d="M4 52h84"/>
+  <g fill="white" opacity=".5">
+    <path d="M23 8h18v2H23zm29 0h10v2H52zM9 20h26v2H9zm0 38h23v2H9z"/>
+    <path d="M8 96h20v2H8zm30 0h22v2H38z"/>
+  </g>
+  <path fill="white" opacity=".28" d="M9 28h35v2H9zm0 6h29v2H9zm0 6h37v2H9zm0 26h28v2H9zm0 6h21v2H9z"/>
+  <path fill="none" stroke="white" opacity=".18" d="M34 94v36M4 134h84"/>
+  <path fill="white" opacity=".28" d="M8 104h16v2H8zm0 6h18v2H8zm0 6h13v2H8zm30-12h30v2H38zm0 6h24v2H38zm0 6h34v2H38zm0 6h20v2H38z"/>
+  <path fill="white" opacity=".35" d="M8 138h18v2H8zm74 0h4v2h-4z"/>
+</svg>
