@@ -1,0 +1,21 @@
+.gitignore
+  s_1ac225bcdb556d::t_0971deb3352bfb 1-2
+install.sh
+  s_1ac225bcdb556d::t_d85b2c5ef6c3bb 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "653451a6a56c423806984387ab12f141751ae03a",
+  "prompts": {},
+  "sessions": {
+    "s_1ac225bcdb556d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c703af87-8e73-436d-9606-df9db4365840",
+        "model": "unknown"
+      },
+      "human_author": "Edward Coleridge Smith <edcoleridgesmith@gmail.com>"
+    }
+  }
+}
