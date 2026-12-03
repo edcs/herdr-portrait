@@ -1,0 +1,24 @@
+README.md
+  s_1ac225bcdb556d::t_044f8dbc96043b 63-64,69-70,88,150
+  s_1ac225bcdb556d::t_d3ab75b897072e 50-62
+layouts/Portrait-Nearhost.json
+  s_1ac225bcdb556d::t_0771903cdcd6d5 1-459
+layouts/Portrait-Nearhost.svg
+  s_1ac225bcdb556d::t_e8acab0ece45b8 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b514712aa2f9c2225727b2344d099419eb09e1ba",
+  "prompts": {},
+  "sessions": {
+    "s_1ac225bcdb556d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c703af87-8e73-436d-9606-df9db4365840",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Edward Coleridge Smith <edcoleridgesmith@gmail.com>"
+    }
+  }
+}
