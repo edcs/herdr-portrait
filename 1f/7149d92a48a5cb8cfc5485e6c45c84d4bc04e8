@@ -1,0 +1,24 @@
+README.md
+  s_1ac225bcdb556d::t_c48140d2ca4971 1-20
+  s_1ac225bcdb556d::t_5e92cc36b3e4f0 21-31
+.gitignore
+  s_1ac225bcdb556d::t_0971deb3352bfb 1-2
+install.sh
+  s_1ac225bcdb556d::t_d85b2c5ef6c3bb 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1f7149d92a48a5cb8cfc5485e6c45c84d4bc04e8",
+  "prompts": {},
+  "sessions": {
+    "s_1ac225bcdb556d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c703af87-8e73-436d-9606-df9db4365840",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Edward Coleridge Smith <edcoleridgesmith@gmail.com>"
+    }
+  }
+}
