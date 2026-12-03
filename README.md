@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/portrait-dark.png" width="520" alt="The Portrait layout: Claude Code above a git diff, with Spaces and Agents in a dock below">
+  <img src="screenshots/portrait-dark.png" width="520" alt="The Portrait layout: Claude Code above a git diff, with Spaces and Agents in a dock below">
 </p>
 
 ## Why
@@ -41,9 +41,9 @@ dock under the panes, so each terminal gets the full width of the screen.
 
 <table>
   <tr>
-    <td align="center"><img src="docs/portrait-changes.png" width="280" alt="Changes panel beside the panes"><br><sub>Changes beside the panes</sub></td>
-    <td align="center"><img src="docs/portrait-fullscreen.png" width="280" alt="A full-screen program filling the pane edge to edge"><br><sub>Full-screen programs, edge to edge</sub></td>
-    <td align="center"><img src="docs/portrait-light.png" width="280" alt="The layout in the light Paper theme with the Files panel open"><br><sub>Light theme, with Files</sub></td>
+    <td align="center"><img src="screenshots/portrait-changes.png" width="280" alt="Changes panel beside the panes"><br><sub>Changes beside the panes</sub></td>
+    <td align="center"><img src="screenshots/portrait-fullscreen.png" width="280" alt="A full-screen program filling the pane edge to edge"><br><sub>Full-screen programs, edge to edge</sub></td>
+    <td align="center"><img src="screenshots/portrait-light.png" width="280" alt="The layout in the light Paper theme with the Files panel open"><br><sub>Light theme, with Files</sub></td>
   </tr>
 </table>
 
