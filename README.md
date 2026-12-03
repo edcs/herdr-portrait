@@ -1,31 +1,142 @@
-# herdr-portrait
+<h1 align="center">Herdr Portrait</h1>
 
-Personal layouts for the Herdr desktop app (`herdr-app`), kept in one place and
-linked into each machine's `~/.config/herdr-app/layouts`.
+<p align="center">
+  A portrait layout for the <a href="https://herdr.dev">Herdr</a> desktop app, built on its 0.1.19 look.<br>
+  Your terminals and agents fill the top of a tall screen, and your spaces and agents sit in a dock underneath.
+</p>
 
-## Layouts
+<p align="center">
+  <img alt="Herdr 0.1.19 or later" src="https://img.shields.io/badge/herdr-0.1.19%2B-3b82f6">
+  <img alt="macOS and Linux" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-555">
+  <img alt="No mods needed" src="https://img.shields.io/badge/mods-shipped%20only-2ea44f">
+</p>
 
-- **Portrait**: the 0.1.19 "Herdr" (`main`) look turned for a tall screen. Tabs
-  and the sheet (panes, with Files and Changes beside them) on top, and a dock
-  below with Spaces and Agents side by side and the machines/settings footer.
-  It uses the shipped `sheet-tabs`, `sheet-pane` and `sheet-side` mods, so it
-  picks up their fixes when Herdr updates. Settings › Look offers the same Pane
-  gaps, Space marks and Helpers options as the default layout. There is no
-  sidebar button, because the dock isn't a sidebar.
+<p align="center">
+  <img src="docs/portrait-dark.png" width="520" alt="The Portrait layout: Claude Code above a git diff, with Spaces and Agents in a dock below">
+</p>
+
+## Why
+
+Herdr's default layout puts the spaces and agents sidebar on the left, which suits a wide
+screen. On a monitor turned on its side, that sidebar takes width you'd rather give to your
+terminals and leaves empty space at the bottom of the list. Portrait moves the sidebar into a
+dock under the panes, so each terminal gets the full width of the screen.
+
+## Features
+
+- **The 0.1.19 look.** Tabs, pane headers and programs share one rounded surface, and the
+  active tab takes the color of a full-screen program.
+- **Folder and branch in every pane header**, as in the default layout.
+- **A dock with Spaces and Agents side by side.** It includes the *Search or run* box,
+  each space's branch, the agent count in the Agents heading, and the machine and settings
+  footer. Drag the boundary above the dock to resize it.
+- **Files and Changes beside the panes**, opened from the buttons at the top right.
+- **The same Settings › Look options as the default layout:** Pane gaps, Space marks and
+  Helpers.
+- **Uses only mods that ship with Herdr** (`sheet-tabs`, `sheet-pane`, `sheet-side`, `files`,
+  `changes`), so fixes to them in Herdr updates reach this layout too.
+- **Light and dark.** It follows the theme you pick in Herdr.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/portrait-changes.png" width="280" alt="Changes panel beside the panes"><br><sub>Changes beside the panes</sub></td>
+    <td align="center"><img src="docs/portrait-fullscreen.png" width="280" alt="A full-screen program filling the pane edge to edge"><br><sub>Full-screen programs, edge to edge</sub></td>
+    <td align="center"><img src="docs/portrait-light.png" width="280" alt="The layout in the light Paper theme with the Files panel open"><br><sub>Light theme, with Files</sub></td>
+  </tr>
+</table>
+
+## Requirements
+
+- The Herdr desktop app (`herdr-app`) **0.1.19 or later**. Earlier versions don't ship the
+  `sheet-*` mods that this layout uses.
+- `bash` and `ln` for the install script (macOS and Linux). On Windows, copy the two files in
+  `layouts/` into Herdr's `layouts` folder by hand.
 
 ## Install
 
 ```sh
-git clone https://github.com/edcs/herdr-portrait ~/Code/edcs/herdr-portrait   # already there on Syncthing machines
+git clone https://github.com/edcs/herdr-portrait.git ~/Code/edcs/herdr-portrait
 ~/Code/edcs/herdr-portrait/install.sh
 ```
 
-`install.sh` symlinks every file in `layouts/` into Herdr's layouts folder
-(`$HERDR_APP_HOME/layouts` if set). Edits in the repo show up in Herdr at once.
-Your clicks (sizes, hidden panels) stay in Herdr's own `layouts/.state/`, per machine.
+`install.sh` symlinks each file in `layouts/` into `~/.config/herdr-app/layouts`, or into
+`$HERDR_APP_HOME/layouts` if that variable is set. If a real file with the same name is already
+there, it's renamed to `<name>.pre-link-<time>` rather than overwritten.
 
-## Updating after a Herdr release
+Because the files are linked rather than copied, a `git pull` updates the layout, and Herdr
+reloads it straight away.
 
-Herdr's own `main` layout is read-only and replaced on each start, so after an
-update compare `~/.config/herdr-app/layouts/main.json` with `layouts/Portrait.json`,
-carry over what changed, and bump `cloned_from.version`.
+## Use
+
+Open **Settings › Look** and pick **Portrait**. You can also press <kbd>Ctrl</kbd>
+<kbd>Shift</kbd> <kbd>L</kbd> to cycle through layouts, or run:
+
+```sh
+herdr-app do layout.switch '{"name":"Portrait"}'
+```
+
+### Options
+
+These appear in the layout's card under **Settings › Look**.
+
+| Option      | Values              | What it does                                              |
+| ----------- | ------------------- | --------------------------------------------------------- |
+| Pane gaps   | Off, 4, 8, 12       | Space between split panes. With a gap, each pane gets its own rounded frame. |
+| Space marks | Color, Letter       | Marks each space with a color dot, or with its first letter. |
+| Helpers     | Show, Folded        | Whether an agent's helpers start expanded in the Agents list. |
+
+## Layout
+
+```text
+┌──────────────────────────────────────────┐
+│ ● ● ●  tab │ tab │ +        Files Changes │  sheet-tabs
+├──────────────────────────────┬───────────┤
+│ pane header · folder · branch│           │
+│                              │  Files /  │  sheet-pane
+│           terminals          │  Changes  │  (panel opens on demand)
+│                              │           │
+├──────────────────────────────┴───────────┤
+│ Search or run      │ Agents 3            │
+│ Spaces          +  │ Working …           │  sheet-side
+│ ● api              │ Idle …              │  (spaces | agents)
+│ ● website          │                     │
+├────────────────────┴─────────────────────┤
+│ This computer ⌄                        ⚙ │  sheet-side foot
+└──────────────────────────────────────────┘
+```
+
+Node ids (`tabs`, `sheet`, `main`, `panel`, `dock`, `spaces`, `agents`) match Herdr's own
+layout wherever they have the same job. This lets the shipped mods and the Pane gaps option
+find the nodes they act on.
+
+## Customize
+
+Edit `layouts/Portrait.json`. Herdr reloads it when you save, and `herdr-app status` reports
+any errors. Herdr's layout reference is in `~/.config/herdr-app/AGENTS.md` on any machine
+with Herdr installed.
+
+Sizes you change by dragging, and panels you show or hide, are saved per machine in
+`~/.config/herdr-app/layouts/.state/`, not in this repo.
+
+## Keeping up with Herdr
+
+Herdr replaces its own `main` layout on every update, but it never changes personal layouts
+like this one. After a Herdr release that changes the default look:
+
+1. Compare `~/.config/herdr-app/layouts/main.json` with `layouts/Portrait.json`.
+2. Carry over the changes, leaving out the sidebar's structure.
+3. Update `cloned_from.version` to the new release.
+
+## Uninstall
+
+```sh
+rm ~/.config/herdr-app/layouts/Portrait.json ~/.config/herdr-app/layouts/Portrait.svg
+```
+
+Rename any `Portrait.*.pre-link-*` backups to bring back an older version.
+
+---
+
+<sub>Herdr Portrait is an unofficial personal layout. It isn't made by or affiliated with the Herdr project.</sub>
