@@ -1,0 +1,20 @@
+README.md
+  s_1ac225bcdb556d::t_027c71c17ae5b9 117-118
+  s_1ac225bcdb556d::t_83ba01dd665180 1,3-6,8-12,14-55,60,64-116,119-138,140,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8df7764a987df2e07f4d60f5ca06c05bc7d3285f",
+  "prompts": {},
+  "sessions": {
+    "s_1ac225bcdb556d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c703af87-8e73-436d-9606-df9db4365840",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Edward Coleridge Smith <edcoleridgesmith@gmail.com>"
+    }
+  }
+}
