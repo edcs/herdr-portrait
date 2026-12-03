@@ -47,12 +47,27 @@ dock under the panes, so each terminal gets the full width of the screen.
   </tr>
 </table>
 
+## Portrait + Nearhost
+
+A second layout, `Portrait-Nearhost` ("Portrait + Nearhost" in Settings), adds a column on the
+left for the [Nearhost panel](https://github.com/nearhost/herdr): your dev servers' `.test`
+addresses, server connections, requests waiting for an answer and recent activity, next to the
+same Portrait layout. Drag its edge to resize it (240 to 560px), or hide it with its header
+button and bring it back with the tab bar's sidebar button.
+
+<p align="center">
+  <img src="screenshots/portrait-nearhost.png" width="620" alt="Portrait with the Nearhost panel in a column on the left">
+</p>
+
+It needs the `nearhost` mod from [nearhost/herdr](https://github.com/nearhost/herdr) installed.
+Without it, Herdr's settings mark the layout as needing a missing mod.
+
 ## Requirements
 
 - The Herdr desktop app (`herdr-app`) **0.1.19 or later**. Earlier versions don't ship the
   `sheet-*` mods that this layout uses.
-- `bash` and `ln` for the install script (macOS and Linux). On Windows, copy the two files in
-  `layouts/` into Herdr's `layouts` folder by hand.
+- `bash` and `ln` for the install script (macOS and Linux). On Windows, copy the files in
+  `layouts/` you want into Herdr's `layouts` folder by hand.
 
 ## Install
 
@@ -70,7 +85,7 @@ reloads it straight away.
 
 ## Use
 
-Open **Settings › Look** and pick **Portrait**. You can also press <kbd>Ctrl</kbd>
+Open **Settings › Look** and pick **Portrait** (or **Portrait + Nearhost**). You can also press <kbd>Ctrl</kbd>
 <kbd>Shift</kbd> <kbd>L</kbd> to cycle through layouts, or run:
 
 ```sh
@@ -132,7 +147,7 @@ like this one. After a Herdr release that changes the default look:
 ## Uninstall
 
 ```sh
-rm ~/.config/herdr-app/layouts/Portrait.json ~/.config/herdr-app/layouts/Portrait.svg
+rm ~/.config/herdr-app/layouts/Portrait{,-Nearhost}.{json,svg}
 ```
 
 Rename any `Portrait.*.pre-link-*` backups to bring back an older version.
