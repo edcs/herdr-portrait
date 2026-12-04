@@ -52,7 +52,7 @@ dock under the panes, so each terminal gets the full width of the screen.
 A second layout, `Portrait-Nearhost` ("Portrait + Nearhost" in Settings), adds a column on the
 left for the [Nearhost panel](https://github.com/nearhost/herdr): your dev servers' `.test`
 addresses, server connections, requests waiting for an answer and recent activity, next to the
-same Portrait layout. Drag its edge to resize it (240 to 560px), or hide it with its header
+same Portrait layout. Drag its edge to resize it (240 to 960px), or hide it with its header
 button and bring it back with the tab bar's sidebar button.
 
 <p align="center">
