@@ -66,6 +66,12 @@ and `github-prs` from [lucasprag/herdr-github-prs](https://github.com/lucasprag/
 which also needs the [GitHub CLI](https://cli.github.com) signed in. Without them, Herdr's settings
 mark the layout as needing a missing mod. The screenshot above predates the pull requests panel.
 
+## Portrait + PRs
+
+A third layout, `Portrait-PRs` ("Portrait + PRs" in Settings), has only the pull requests panel in
+the left column, for machines without Nearhost. It needs the `github-prs` mod and the GitHub CLI,
+as above. Drag the column's edge to resize it (240 to 960px).
+
 ## Requirements
 
 - The Herdr desktop app (`herdr-app`) **0.1.19 or later**. Earlier versions don't ship the
@@ -89,7 +95,7 @@ reloads it straight away.
 
 ## Use
 
-Open **Settings › Look** and pick **Portrait** (or **Portrait + Nearhost**). You can also press <kbd>Ctrl</kbd>
+Open **Settings › Look** and pick **Portrait**, **Portrait + Nearhost** or **Portrait + PRs**. You can also press <kbd>Ctrl</kbd>
 <kbd>Shift</kbd> <kbd>L</kbd> to cycle through layouts, or run:
 
 ```sh
@@ -151,7 +157,7 @@ like this one. After a Herdr release that changes the default look:
 ## Uninstall
 
 ```sh
-rm ~/.config/herdr-app/layouts/Portrait{,-Nearhost}.{json,svg}
+rm ~/.config/herdr-app/layouts/Portrait{,-Nearhost,-PRs}.{json,svg}
 ```
 
 Rename any `Portrait.*.pre-link-*` backups to bring back an older version.
