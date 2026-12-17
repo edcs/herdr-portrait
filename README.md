@@ -52,15 +52,19 @@ dock under the panes, so each terminal gets the full width of the screen.
 A second layout, `Portrait-Nearhost` ("Portrait + Nearhost" in Settings), adds a column on the
 left for the [Nearhost panel](https://github.com/nearhost/herdr): your dev servers' `.test`
 addresses, server connections, requests waiting for an answer and recent activity, next to the
-same Portrait layout. Drag its edge to resize it (240 to 960px), or hide it with its header
+same Portrait layout. Above it sits a
+[GitHub pull requests panel](https://github.com/lucasprag/herdr-github-prs); drag the line between
+the two to share out the height. Drag the column's edge to resize it (240 to 960px), or hide it with its header
 button and bring it back with the tab bar's sidebar button.
 
 <p align="center">
   <img src="screenshots/portrait-nearhost.png" width="620" alt="Portrait with the Nearhost panel in a column on the left">
 </p>
 
-It needs the `nearhost` mod from [nearhost/herdr](https://github.com/nearhost/herdr) installed.
-Without it, Herdr's settings mark the layout as needing a missing mod.
+It needs two mods installed: `nearhost` from [nearhost/herdr](https://github.com/nearhost/herdr),
+and `github-prs` from [lucasprag/herdr-github-prs](https://github.com/lucasprag/herdr-github-prs),
+which also needs the [GitHub CLI](https://cli.github.com) signed in. Without them, Herdr's settings
+mark the layout as needing a missing mod. The screenshot above predates the pull requests panel.
 
 ## Requirements
 

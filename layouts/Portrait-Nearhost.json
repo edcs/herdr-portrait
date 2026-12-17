@@ -218,28 +218,55 @@
       },
       "min": 240,
       "max": 960,
-      "resizable": false,
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent",
+        "active": "accent"
+      },
       "children": [
         {
-          "id": "nearhost-top",
+          "id": "prs",
           "type": "block",
           "size": {
-            "px": 46
+            "weight": 0.8
           },
-          "window_drag": true,
+          "min": 160,
           "content": {
-            "mod": "nearhost",
-            "props": {
-              "part": "top"
-            }
+            "mod": "github-prs"
           }
         },
         {
-          "id": "nearhost",
-          "type": "block",
-          "content": {
-            "mod": "nearhost"
-          }
+          "id": "nearhost-panel",
+          "type": "column",
+          "size": {
+            "weight": 1.2
+          },
+          "min": 200,
+          "resizable": false,
+          "children": [
+            {
+              "id": "nearhost-top",
+              "type": "block",
+              "size": {
+                "px": 46
+              },
+              "window_drag": true,
+              "content": {
+                "mod": "nearhost",
+                "props": {
+                  "part": "top"
+                }
+              }
+            },
+            {
+              "id": "nearhost",
+              "type": "block",
+              "content": {
+                "mod": "nearhost"
+              }
+            }
+          ]
         }
       ]
     },
